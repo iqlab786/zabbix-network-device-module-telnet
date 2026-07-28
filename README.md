@@ -1,0 +1,1 @@
+# zabbix-network-device-module-telnet
